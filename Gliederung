@@ -1,0 +1,27 @@
+Kapitel
+Inhalt
+Seiten
+1 Einleitung
+1.1 Problem: regulatorische Anforderungen ändern sich, Wissen liegt verstreut; 1.2 Forschungslücke; 1.3 Forschungsfragen; 1.4 Vorgehen; 1.5 Abgrenzung (keine Rechtsberatung); 1.6 Aufbau
+4
+2 Grundlagen
+2.1 Regulatorische Anforderungen im Produktmanagement; 2.2 ESPR und Digitaler Produktpass (Rechtsrahmen, delegierte Rechtsakte, Batterieverordnung); 2.3 LLM-Grundlagen (Kontextfenster, Halluzination, "Lost in the Middle"); 2.4 Wissensspeicher: Langkontext, RAG, Agent Memory, LLM-Wiki; 2.5 Bewertungsfähigkeiten von Gedächtnissystemen
+10
+3 Stand der Forschung
+3.1 LLM und RAG für Compliance und Gap-Analyse; 3.2 Regulatory Change Analysis; 3.3 Zeitlich versionierte Rechtstexte; 3.4 DPP-Umsetzungsforschung; 3.5 Forschungslücke
+7
+4 Methodik
+4.1 Forschungsdesign (kontrolliertes Experiment, optional Design Science); 4.2 Aufbau des Artefakts; 4.3 Korpus und Datenschutz; 4.4 Gold Standard und Bewerter; 4.5 Bedingungen; 4.6 Änderungsszenarien; 4.7 Metriken und Statistik; 4.8 Validitätsbedrohungen
+10
+5 Ergebnisse
+5.1 Deskriptiv; 5.2 RQ1 Abgleich; 5.3 RQ2 Änderungen; 5.4 RQ3 Skalierung; 5.5 Fehleranalyse (typische Fehlerfälle)
+8
+6 Diskussion
+6.1 Interpretation; 6.2 Implikationen für das Produktmanagement; 6.3 Limitationen; 6.4 Abgrenzungen
+5
+7 Fazit und Ausblick
+Antworten auf die RQs, Empfehlung, offene Punkte
+2
+Anhang
+A Schema/Prompts des Wikis; B Korpusverzeichnis; C Gold Standard und Bewerterleitfaden; D Änderungsszenarien; E Erklärung zur KI-Nutzung
+ohne Limit
