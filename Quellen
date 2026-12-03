@@ -1,38 +1,28 @@
 Literaturübersicht
-
-Die folgende Übersicht dokumentiert die recherchierte Literatur, ihre Relevanz für die Arbeit und den aktuellen Prüfstand.
-
-Legende
-
-✅ Volltext gelesen
-🟡 Abstract gelesen
-🔵 Preprint / bibliografische Prüfung erforderlich
-⚪ Nur indirekt bekannt / noch nicht geprüft
 A – DPP und Rechtsrahmen
-Quelle	Verwendung	Status / Einschränkung
-Paeplow et al. (2026), A stakeholder theory perspective on digital product passport implementation, J. Ind. Ecol.	Kernquelle: 315 Anforderungen, 14 Stakeholder; Grundlage für Korpus und Gold Standard	✅ Volltext; Momentaufnahme, manuelle Kodierung, nur ESPR und Batterieverordnung
-Gieß & Möller (2025); Jensen et al. (2023, 2024); Langley et al. (2023); King et al. (2023); van Capelleveen et al. (2023)	Standardliteratur für Kapitel 2.2 und 3.4	⚪ Nur über Paeplow et al. bekannt; Originale suchen
-Conceptualizing Digital Product Passports in Information Systems Research (Springer)	Begriffsklärung und Abgrenzung	🟡 Nur Abstract; Autoren nicht verifiziert
-Chalmers-Review zur DPP-Einführung (ABCDE-Modell)	Hemmnisse: Datenfragmentierung, Interoperabilität, uneinheitliche Gesetzgebung	🟡 Nur Abstract
-SLR zu DPP und intelligenter Kreislaufwirtschaft	Organisatorische Herausforderungen, insbesondere KMU; PRISMA, Datenstand April 2025	🟡 Nur Abstract
-EU-Verordnung 2024/1781 (ESPR), EU-Verordnung 2023/1542 (Batterien), COM(2025) 187, EU-Kommissionsseite zum DPP	Primärrecht: Rechtsstand und verbindliche Fristen	⚪ Aktenzeichen identifiziert; EUR-Lex-Rechtstexte noch selbst lesen
-B – LLM, RAG und Regulatory Compliance
-Quelle	Verwendung	Status / Einschränkung
-Abualhaija et al. (2024), AI-enabled Regulatory Change Analysis of Legal Requirements (MURCIA), IEEE RE	Taxonomie regulatorischer Änderungen; Vorlage für RQ2	🟡 Abstract; begutachtete Fachkonferenz
-Elahidoost et al., Investigating Automated Change Impact Analysis in FinTech Regulations, Information and Software Technology	RQ2: fünf Änderungsumfänge, 93 annotierte Änderungen, sieben LLMs; Kritik an fehlender Nachvollziehbarkeit	🟡 Abstract; Jahr nicht verifiziert
-Abualhaija et al. (2025), LLM-assisted Extraction of Regulatory Requirements, RE	DSGVO-Fallstudie; Warnung vor Anforderungen aus Trainingswissen trotz RAG	🟡 Abstract
-Mariyanayagam (2026), Evaluating RAG for Automated Regulatory Gap Analysis, Chalmers	Methodische Vorlage: 2×2-Experiment, Gold Standard, McNemar-Test, Expertenprüfung	✅ Über 80 % gelesen; Masterarbeit, nur ein Gold-Standard-Experte, Einmal-Läufe
-Das & Deb (2025), A Multi-Agent RAG Framework for Regulatory Compliance Checking of Software Requirements	Agentenbasierte RAG-Variante zur Abgrenzung	🟡 Abstract; TOSEM-Zuordnung prüfen
-Sun et al. (2025), A Compliance Checking Framework Based on RAG, COLING	Trennung statischer und dynamischer Wissensschicht	🟡 Abstract; Autorenangabe aus Chalmers-Arbeit
-Masoudifard et al., Graph-RAG and Prompt Engineering for Requirement Traceability and Compliance Checks	Graph-RAG als Alternative zum Wiki	🔵 Preprint
-C – Geänderte und versionierte Rechtstexte (Kern für RQ2)
-Quelle	Verwendung	Status / Einschränkung
-Yao et al. (2026), When the Correct Law Still Fails, AACL	Zentrale Referenz: Law-in-Force Retrieval; inhaltlich passende Passage kann zum Stichtag ungültig sein	🟡 Abstract; begutachtet
-Cymbler et al. (2026), Temporal Misgrounding in Legal RAG	Vergleich LLM, statisches RAG und versionsbewusstes RAG; Begriff „Temporal Misgrounding“	🔵 Preprint; Autorenangabe prüfen
-TimelyRAG	Benchmark für Regelwerke mit aufeinanderfolgenden Änderungen	🔵 Preprint; Autoren nicht geprüft
-de Martim (2025), An Ontology-Driven Graph RAG for Legal Norms (SAT-Graph RAG)	Modellierung von Rechtsnorm und zeitgestempelter Fassung	🔵 Preprint; Abruf gescheitert, Autorenangabe prüfen
-Preprint zur Zeitrobustheit von LLMs im Gesetzesrecht	Vergleich zweier RAG-Varianten mit Stichtagsfilter	🔵 Preprint; Titel und Autoren prüfen
-Beyond Probabilistic Similarity	Kritische Gegenposition: Stichtagsabfrage garantiert keine Rekonstruktion der Änderungsereignisse	🔵 Preprint
-D – Gedächtnis und LLM-Wiki
-Quelle	Verwendung	Status / Einschränkung
-Wu et al. (2025), LongMemEval, ICLR	Evaluationsdimensionen: Informationsextraktion, Multi-Session-Schließen, zeitliches Schließen, Wiss
+Paeplow et al. (2026)	Kernquelle, 315 Anforderungen, Gold Standard	Volltext
+Gieß & Möller (2025) u. a.	Grundlagen Kapitel 2.2 und 3.4	Original suchen
+Conceptualizing Digital Product Passports	Begriffsklärung	Abstract
+Chalmers-Review (ABCDE)	DPP-Hemmnisse	Abstract
+SLR zu DPP und Kreislaufwirtschaft	Organisatorische Herausforderungen, KMU	Abstract
+ESPR, Batterieverordnung, COM(2025) 187	Rechtlicher Rahmen und Fristen	Primärtexte prüfen
+
+B – Gedächtnis und LLM-Wiki
+Wu et al. (2025), LongMemEval	Evaluationsdimensionen für Gedächtnis	Abstract
+Zhang et al. (2024)	Survey zu LLM-Agent-Memory	Preprint
+Hu et al. (2025), Tang et al. (2026)	Aktualisierung der Gedächtnistaxonomie	Abstract
+Du (2026)	Ergänzende Memory-Quelle	Zweite Wahl
+Karpathy (2026), LLM Wiki	Primärquelle des Wiki-Musters	Gelesen
+Wiki vs. Vektor-RAG	Kontrollierter Vergleich	Preprint
+Atlan, MindStudio, finisky, DEV	Praxisperspektiven	Blogs
+
+C - Langkontext gegen RAG
+Liu et al. (2023), Lost in the Middle	Positionsverzerrung	Original suchen
+Leng et al. (2024), Databricks	Kontextlänge und RAG-Leistung	Abstract
+Li et al. (2025)	Vergleich Langkontext und RAG	Preprint
+
+F – Methodik
+Quelle	Relevanz	Status
+Wohlin et al., Experimentation in Software Engineering	Experimenteller Rahmen	Angaben prüfen
+Zheng et al., LLM-as-a-Judge	LLM-Bewertung	Indirekt bekannt
+Es et al., RAGAS	RAG-Bewertung	Indirekt bekannt
